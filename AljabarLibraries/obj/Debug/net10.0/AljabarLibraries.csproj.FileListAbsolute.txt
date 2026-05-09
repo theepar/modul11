@@ -1,0 +1,11 @@
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.AssemblyInfoInputs.cache
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.AssemblyInfo.cs
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.csproj.CoreCompileInputs.cache
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\bin\Debug\net10.0\AljabarLibraries.deps.json
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\bin\Debug\net10.0\AljabarLibraries.dll
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\bin\Debug\net10.0\AljabarLibraries.pdb
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.dll
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\refint\AljabarLibraries.dll
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.pdb
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\ref\AljabarLibraries.dll
