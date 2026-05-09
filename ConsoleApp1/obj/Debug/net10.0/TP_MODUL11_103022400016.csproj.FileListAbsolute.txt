@@ -16,3 +16,4 @@ D:\Kodingan\VS\TP_MODUL11_103022400016\ConsoleApp1\obj\Debug\net10.0\refint\TP_M
 D:\Kodingan\VS\TP_MODUL11_103022400016\ConsoleApp1\obj\Debug\net10.0\TP_MODUL11_103022400016.pdb
 D:\Kodingan\VS\TP_MODUL11_103022400016\ConsoleApp1\obj\Debug\net10.0\TP_MODUL11_103022400016.genruntimeconfig.cache
 D:\Kodingan\VS\TP_MODUL11_103022400016\ConsoleApp1\obj\Debug\net10.0\ref\TP_MODUL11_103022400016.dll
+D:\Kodingan\VS\TP_MODUL11_103022400016\ConsoleApp1\obj\Debug\net10.0\TP_MODUL11_103022400016.sourcelink.json

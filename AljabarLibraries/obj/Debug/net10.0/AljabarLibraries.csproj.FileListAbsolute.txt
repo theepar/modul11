@@ -9,3 +9,4 @@ D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\Aljaba
 D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\refint\AljabarLibraries.dll
 D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.pdb
 D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\ref\AljabarLibraries.dll
+D:\Kodingan\VS\TP_MODUL11_103022400016\AljabarLibraries\obj\Debug\net10.0\AljabarLibraries.sourcelink.json
